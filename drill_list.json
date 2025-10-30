@@ -1,0 +1,30 @@
+[
+  {
+    "id": 3,
+    "question": "`ex-01_1.sql` 👉 `s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`created_on` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
+    "answer": "id\tname\tlevel\tcreated_on\n1\tMarvin\t35\t2020-09-23\n2\tZach\t62\t2020-10-25\n3\tCharlie\t57\t2020-12-05\n4\tTom\t1\t2020-12-05\n5\tIvan\t39\t2021-02-15\n6\tAlice\t42\t2021-06-14\n7\tTrudy\t48\t2021-11-28\n8\tBob\t33\t2022-03-22\n9\tWalter\t73\t2022-04-06\n10\tOscar\t44\t2022-11-10\n11\tEllen\t51\t2022-08-30\n12\tDave\t68\t2023-01-19\n13\tMallet\t64\t2023-02-02\n14\tEve\t46\t2023-09-07\n15\tTrent\t50\t2023-10-04\n16\tSteve\t70\t2024-01-27\n17\tWendy\t56\t2024-03-18\n18\tCarol\t28\t2024-05-11\n19\tJack\t61\t2024-07-12",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "question": "`ex-01_2.sql` 👉 `s_characters` テーブルのすべてのレコードについて `id`、`last_login_at`、`created_on`、`id` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
+    "answer": "id\tlast_login_at\tcreated_on\tid\n1\t2025-07-24 13:31:00\t2020-09-23\t1\n2\t2025-07-30 18:33:00\t2020-10-25\t2\n3\t2025-07-29 20:37:00\t2020-12-05\t3\n4\tNULL\t2020-12-05\t4\n5\t2025-07-18 19:29:00\t2021-02-15\t5\n6\t2025-09-18 14:22:00\t2021-06-14\t6\n7\t2025-09-29 12:37:00\t2021-11-28\t7\n8\t2025-08-03 09:11:00\t2022-03-22\t8\n9\t2025-09-14 22:10:00\t2022-04-06\t9\n10\t2025-09-10 21:00:00\t2022-11-10\t10\n11\t2025-09-25 23:55:00\t2022-08-30\t11\n12\t2025-08-15 16:08:00\t2023-01-19\t12\n13\t2025-08-27 18:50:00\t2023-02-02\t13\n14\t2025-10-07 10:17:00\t2023-09-07\t14\n15\t2025-10-11 17:20:00\t2023-10-04\t15\n16\t2025-10-06 09:14:00\t2024-01-27\t16\n17\t2025-08-08 10:56:00\t2024-03-18\t17\n18\t2025-10-03 11:42:00\t2024-05-11\t18\n19\t2025-09-02 15:43:00\t2024-07-12\t19",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "question": "`ex-02_1.sql` 👉 `s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`job` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「ID」「名前」「レベル」「ジョブ」となるようにせよ。",
+    "answer": "ID\t名前\tレベル\tジョブ\n1\tMarvin\t35\tPriest\n2\tZach\t62\tNinja\n3\tCharlie\t57\tWizard\n4\tTom\t1\tFighter\n5\tIvan\t39\tMonk\n6\tAlice\t42\tPriest\n7\tTrudy\t48\tFighter\n8\tBob\t33\tMonk\n9\tWalter\t73\tSamurai\n10\tOscar\t44\tFighter\n11\tEllen\t51\tWizard\n12\tDave\t68\tSamurai\n13\tMallet\t64\tWizard\n14\tEve\t46\tNinja\n15\tTrent\t50\tPriest\n16\tSteve\t70\tSamurai\n17\tWendy\t56\tFighter\n18\tCarol\t28\tPriest\n19\tJack\t61\tWizard",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "question": "`ex-02_2.sql` 👉 `s_users` テーブルのすべてのレコードについて `id`、`name`、`age` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「出席番号」「氏名」「年齢」となるようにせよ。",
+    "answer": "ID\t名前\t年齢\n1\tAlice\t20\n2\tBob\t25",
+    "another": "",
+    "explanation": ""
+  }
+]

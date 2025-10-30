@@ -1,0 +1,38 @@
+:root{--black:#111;--white:#fff;--bg:#fafafa;--blue:#cfe8ff;--red:#ffd6d6}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"ヒラギノ角ゴ ProN W3",Meiryo, sans-serif;background:var(--bg);color:var(--black);margin:0;padding:1rem}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+header h1{margin:0;font-size:1.2rem}
+.header-controls button{padding:.4rem .6rem;border:1px solid #ccc;background:#fff;border-radius:4px;cursor:pointer}
+main{max-width:980px;margin:0 auto}
+section{background:#fff;border:1px solid #ddd;padding:1rem;margin-bottom:1rem;border-radius:6px}
+h2{margin-top:0}
+.lecture{margin-bottom:1rem;padding:0.6rem;border-top:1px dashed #eee}
+.q{margin:0.5rem 0;padding:0.6rem;border:1px solid #f0f0f0;border-radius:6px;background:#fff}
+.q pre{background:#f8f8f8;padding:.6rem;border-radius:4px;overflow:auto}
+.input-row{display:flex;gap:.6rem;align-items:center;margin-top:.5rem}
+.input-row input[type="text"], .input-row textarea{flex:1;padding:.5rem;border:1px solid #ccc;border-radius:4px}
+.small-btn{padding:.4rem .6rem;border:1px solid #ccc;background:#fff;border-radius:4px;cursor:pointer}
+.result{margin-top:.5rem;padding:.5rem;border-radius:4px}
+.result.correct{background:var(--blue);border:1px solid #99c2ff}
+.result.wrong{background:var(--red);border:1px solid #ff9b9b}
+.answer-box{margin-top:.4rem;padding:.5rem;border:1px dashed #ccc;background:#fff}
+.meta{font-size:0.85rem;color:#666}
+.code-block{white-space:pre-wrap;font-family:Consolas,monospace;font-size:0.95rem}
+code,.inline-code{font-family:Consolas,Monaco,monospace;background:#f4f4f4;padding:2px 4px;border-radius:3px;font-size:0.9em}
+/* SQL エディタ風 */
+.sql-editor{display:flex;border:1px solid #ddd;border-radius:6px;overflow:hidden;position:relative}
+.sql-editor .gutter{background:#f4f4f4;padding:.6rem .4rem;min-width:40px;text-align:right;color:#666;font-family:Consolas,monospace;line-height:1.4;overflow:hidden;white-space:pre;font-size:0.95rem;user-select:none}
+.sql-editor .editor-container{flex:1;position:relative;display:flex;background:#fff}
+.sql-editor .highlight-layer{position:absolute;top:0;left:0;right:0;bottom:0;padding:.6rem;font-family:Consolas,monospace;font-size:0.95rem;line-height:1.4;white-space:pre-wrap;word-wrap:break-word;color:#000;pointer-events:none;overflow:hidden;z-index:1}
+.sql-editor .highlight-layer .keyword{color:#0000ff;font-weight:bold}
+.sql-editor .highlight-layer .string{color:#a31515}
+.sql-editor .highlight-layer .comment{color:#008000;font-style:italic}
+.sql-editor textarea.sql-input{flex:1;border:0;padding:.6rem;font-family:Consolas,monospace;font-size:0.95rem;line-height:1.4;resize:none;min-height:120px;max-height:600px;outline:none;overflow-y:auto;background:transparent;position:relative;z-index:2;color:transparent;caret-color:#000}
+textarea.sql-input{height:120px}
+.editor-controls{display:flex;gap:.4rem;margin-top:.5rem}
+.output-table{width:100%;border-collapse:collapse;margin-top:.5rem}
+.output-table th,.output-table td{border:1px solid #ddd;padding:.4rem;text-align:left;font-family:Consolas,monospace}
+.output-pre{white-space:pre-wrap;background:#f8f8f8;padding:.5rem;border-radius:4px}
+footer{max-width:980px;margin:0 auto;color:#666;font-size:0.9rem}
