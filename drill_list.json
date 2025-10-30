@@ -1,29 +1,73 @@
 [
   {
     "id": 3,
-    "question": "`ex-01_1.sql` 👉 `s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`created_on` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
+    "filename": "ex-01_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`created_on` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
     "answer": "id\tname\tlevel\tcreated_on\n1\tMarvin\t35\t2020-09-23\n2\tZach\t62\t2020-10-25\n3\tCharlie\t57\t2020-12-05\n4\tTom\t1\t2020-12-05\n5\tIvan\t39\t2021-02-15\n6\tAlice\t42\t2021-06-14\n7\tTrudy\t48\t2021-11-28\n8\tBob\t33\t2022-03-22\n9\tWalter\t73\t2022-04-06\n10\tOscar\t44\t2022-11-10\n11\tEllen\t51\t2022-08-30\n12\tDave\t68\t2023-01-19\n13\tMallet\t64\t2023-02-02\n14\tEve\t46\t2023-09-07\n15\tTrent\t50\t2023-10-04\n16\tSteve\t70\t2024-01-27\n17\tWendy\t56\t2024-03-18\n18\tCarol\t28\t2024-05-11\n19\tJack\t61\t2024-07-12",
     "another": "",
     "explanation": ""
   },
   {
     "id": 3,
-    "question": "`ex-01_2.sql` 👉 `s_characters` テーブルのすべてのレコードについて `id`、`last_login_at`、`created_on`、`id` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
+    "filename": "ex-01_2.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて `id`、`last_login_at`、`created_on`、`id` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
     "answer": "id\tlast_login_at\tcreated_on\tid\n1\t2025-07-24 13:31:00\t2020-09-23\t1\n2\t2025-07-30 18:33:00\t2020-10-25\t2\n3\t2025-07-29 20:37:00\t2020-12-05\t3\n4\tNULL\t2020-12-05\t4\n5\t2025-07-18 19:29:00\t2021-02-15\t5\n6\t2025-09-18 14:22:00\t2021-06-14\t6\n7\t2025-09-29 12:37:00\t2021-11-28\t7\n8\t2025-08-03 09:11:00\t2022-03-22\t8\n9\t2025-09-14 22:10:00\t2022-04-06\t9\n10\t2025-09-10 21:00:00\t2022-11-10\t10\n11\t2025-09-25 23:55:00\t2022-08-30\t11\n12\t2025-08-15 16:08:00\t2023-01-19\t12\n13\t2025-08-27 18:50:00\t2023-02-02\t13\n14\t2025-10-07 10:17:00\t2023-09-07\t14\n15\t2025-10-11 17:20:00\t2023-10-04\t15\n16\t2025-10-06 09:14:00\t2024-01-27\t16\n17\t2025-08-08 10:56:00\t2024-03-18\t17\n18\t2025-10-03 11:42:00\t2024-05-11\t18\n19\t2025-09-02 15:43:00\t2024-07-12\t19",
     "another": "",
     "explanation": ""
   },
   {
     "id": 3,
-    "question": "`ex-02_1.sql` 👉 `s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`job` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「ID」「名前」「レベル」「ジョブ」となるようにせよ。",
+    "filename": "ex-02_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`job` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「ID」「名前」「レベル」「ジョブ」となるようにせよ。",
     "answer": "ID\t名前\tレベル\tジョブ\n1\tMarvin\t35\tPriest\n2\tZach\t62\tNinja\n3\tCharlie\t57\tWizard\n4\tTom\t1\tFighter\n5\tIvan\t39\tMonk\n6\tAlice\t42\tPriest\n7\tTrudy\t48\tFighter\n8\tBob\t33\tMonk\n9\tWalter\t73\tSamurai\n10\tOscar\t44\tFighter\n11\tEllen\t51\tWizard\n12\tDave\t68\tSamurai\n13\tMallet\t64\tWizard\n14\tEve\t46\tNinja\n15\tTrent\t50\tPriest\n16\tSteve\t70\tSamurai\n17\tWendy\t56\tFighter\n18\tCarol\t28\tPriest\n19\tJack\t61\tWizard",
     "another": "",
     "explanation": ""
   },
   {
     "id": 3,
-    "question": "`ex-02_2.sql` 👉 `s_users` テーブルのすべてのレコードについて `id`、`name`、`age` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「出席番号」「氏名」「年齢」となるようにせよ。",
+    "filename": "ex-02_2.sql",
+    "question": "`s_users` テーブルのすべてのレコードについて `id`、`name`、`age` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「ID」「名前」「年齢」となるようにせよ。",
     "answer": "ID\t名前\t年齢\n1\tAlice\t20\n2\tBob\t25",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-03_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`level`、`buff`、「要調査 / 問題なし」という固定文字列を表示する SQL を記述せよ。最後の列のヘッダ（ラベル）は「不正行為の疑い?」とすること。",
+    "answer": "id\tname\tlevel\tbuff\t不正行為の疑い?\n1\tMarvin\t35\t-0.15\t要調査 / 問題なし\n2\tZach\t62\t0.10\t要調査 / 問題なし\n3\tCharlie\t57\t0.00\t要調査 / 問題なし\n4\tTom\t1\t0.00\t要調査 / 問題なし\n5\tIvan\t39\t-0.07\t要調査 / 問題なし\n6\tAlice\t42\t0.00\t要調査 / 問題なし\n7\tTrudy\t48\t0.00\t要調査 / 問題なし\n8\tBob\t33\t0.05\t要調査 / 問題なし\n9\tWalter\t73\t0.00\t要調査 / 問題なし\n10\tOscar\t44\t0.05\t要調査 / 問題なし\n11\tEllen\t51\t0.10\t要調査 / 問題なし\n12\tDave\t68\t0.00\t要調査 / 問題なし\n13\tMallet\t64\t0.10\t要調査 / 問題なし\n14\tEve\t46\t0.10\t要調査 / 問題なし\n15\tTrent\t50\t0.00\t要調査 / 問題なし\n16\tSteve\t70\t0.05\t要調査 / 問題なし\n17\tWendy\t56\t0.10\t要調査 / 問題なし\n18\tCarol\t28\t-0.20\t要調査 / 問題なし\n19\tJack\t61\t0.05\t要調査 / 問題なし",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-03_2.sql",
+    "question": "`s_users` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。`age` カラムの出力 (XX歳) には、次のセクションで解説する「文字列の結合」を使用する必要があります。",
+    "answer": "grade\tcourse\tname\tage\n4\tM\tAlice\t20歳\n4\tM\tBob\t25歳",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-04_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。",
+    "answer": "id\tsummary\n1\tMarvin (Priest Lv.35)\n2\tZach (Ninja Lv.62)\n3\tCharlie (Wizard Lv.57)\n4\tTom (Fighter Lv.1)\n5\tIvan (Monk Lv.39)\n6\tAlice (Priest Lv.42)\n7\tTrudy (Fighter Lv.48)\n8\tBob (Monk Lv.33)\n9\tWalter (Samurai Lv.73)\n10\tOscar (Fighter Lv.44)\n11\tEllen (Wizard Lv.51)\n12\tDave (Samurai Lv.68)\n13\tMallet (Wizard Lv.64)\n14\tEve (Ninja Lv.46)\n15\tTrent (Priest Lv.50)\n16\tSteve (Samurai Lv.70)\n17\tWendy (Fighter Lv.56)\n18\tCarol (Priest Lv.28)\n19\tJack (Wizard Lv.61)",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-04_2.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。ただし、 `Boosted Level` は `level` を「1.2倍」にして切り上げた値とすること。",
+    "answer": "id\tLevel\tBoosted Level\n1\t35\t42\n2\t62\t75\n3\t57\t69\n4\t1\t2\n5\t39\t47\n6\t42\t51\n7\t48\t58\n8\t33\t40\n9\t73\t88\n10\t44\t53\n11\t51\t62\n12\t68\t82\n13\t64\t77\n14\t46\t56\n15\t50\t60\n16\t70\t84\n17\t56\t68\n18\t28\t34\n19\t61\t74",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-05_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。なお、`battle_position` は `job` が`「Fighter」「Samurai」「Monk」「Ninja」`のときに`「frontline」`、それ以外のときに`「backline」`となるようにすること。",
+    "answer": "id\tname\tjob\tbattle_position\n1\tMarvin\tPriest\tbackline\n2\tZach\tNinja\tfrontline\n3\tCharlie\tWizard\tbackline\n4\tTom\tFighter\tfrontline\n5\tIvan\tMonk\tfrontline\n6\tAlice\tPriest\tbackline\n7\tTrudy\tFighter\tfrontline\n8\tBob\tMonk\tfrontline\n9\tWalter\tSamurai\tfrontline\n10\tOscar\tFighter\tfrontline\n11\tEllen\tWizard\tbackline\n12\tDave\tSamurai\tfrontline\n13\tMallet\tWizard\tbackline\n14\tEve\tNinja\tfrontline\n15\tTrent\tPriest\tbackline\n16\tSteve\tSamurai\tfrontline\n17\tWendy\tFighter\tfrontline\n18\tCarol\tPriest\tbackline\n19\tJack\tWizard\tbackline",
     "another": "",
     "explanation": ""
   }
