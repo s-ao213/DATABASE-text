@@ -157,6 +157,26 @@ function renderDrill(list){
       const p = document.createElement('p'); p.innerHTML = `<strong>Q${idx+1}.</strong> ${formatQuestion(item.question)}`;
       q.appendChild(p);
 
+      // ファイル名表示エリア
+      if(item.filename){
+        const filenameDiv = document.createElement('div');
+        filenameDiv.className = 'filename-display';
+        filenameDiv.textContent = `${lectureId}/${item.filename}`;
+        q.appendChild(filenameDiv);
+      }
+
+      // ヒント表示エリア（初期は非表示）
+      const hintBox = document.createElement('div');
+      hintBox.className = 'hint-box';
+      hintBox.style.display = 'none';
+      const hintTitle = document.createElement('p');
+      hintTitle.innerHTML = '<strong>💡 ヒント: 期待する出力</strong>';
+      hintBox.appendChild(hintTitle);
+      if(item.answer){
+        hintBox.innerHTML += textToTableHtml(item.answer);
+      }
+      q.appendChild(hintBox);
+
       // SQL エディタ（行番号付き + シンタックスハイライト）
       const editorWrap = document.createElement('div'); editorWrap.className='sql-editor';
       const gutter = document.createElement('div'); gutter.className='gutter';
@@ -176,10 +196,12 @@ function renderDrill(list){
 
       const btn = document.createElement('button'); btn.className='small-btn'; btn.textContent='実行して判定';
       const btnClear = document.createElement('button'); btnClear.className='small-btn'; btnClear.textContent='クリア';
+      const btnHint = document.createElement('button'); btnHint.className='small-btn hint-btn'; btnHint.textContent='💡 ヒント';
       const ctrlWrap = document.createElement('div'); ctrlWrap.className='input-row';
       const ctrlInner = document.createElement('div'); ctrlInner.className='editor-controls';
       ctrlInner.appendChild(btn);
       ctrlInner.appendChild(btnClear);
+      ctrlInner.appendChild(btnHint);
       ctrlWrap.appendChild(ctrlInner);
 
       const result = document.createElement('div'); result.className='result'; result.style.display='none';
@@ -262,6 +284,16 @@ function renderDrill(list){
         answerBox.style.display='none'; 
         answerBox.innerHTML='';
         ta.focus(); 
+      });
+
+      btnHint.addEventListener('click', ()=>{
+        if(hintBox.style.display === 'none'){
+          hintBox.style.display = 'block';
+          btnHint.textContent = '💡 ヒントを隠す';
+        }else{
+          hintBox.style.display = 'none';
+          btnHint.textContent = '💡 ヒント';
+        }
       });
 
       btn.addEventListener('click', async ()=>{

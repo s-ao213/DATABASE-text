@@ -21,6 +21,9 @@ h2{margin-top:0}
 .meta{font-size:0.85rem;color:#666}
 .code-block{white-space:pre-wrap;font-family:Consolas,monospace;font-size:0.95rem}
 code,.inline-code{font-family:Consolas,Monaco,monospace;background:#f4f4f4;padding:2px 4px;border-radius:3px;font-size:0.9em}
+.filename-display{margin-top:.5rem;margin-bottom:.5rem;padding:.4rem .6rem;background:#f0f0f0;border-left:3px solid #666;font-family:Consolas,Monaco,monospace;font-size:0.9rem;color:#333;font-weight:bold}
+.hint-box{margin-top:.5rem;margin-bottom:.5rem;padding:.6rem;background:#fffacd;border:1px solid #e6d700;border-radius:4px}
+.hint-box p{margin:0 0 .4rem 0;font-weight:bold;color:#666}
 /* SQL エディタ風 */
 .sql-editor{display:flex;border:1px solid #ddd;border-radius:6px;overflow:hidden;position:relative}
 .sql-editor .gutter{background:#f4f4f4;padding:.6rem .4rem;min-width:40px;text-align:right;color:#666;font-family:Consolas,monospace;line-height:1.4;overflow:hidden;white-space:pre;font-size:0.95rem;user-select:none}
