@@ -172,8 +172,8 @@ function renderDrill(list){
       const hintTitle = document.createElement('p');
       hintTitle.innerHTML = '<strong>💡 ヒント: 期待する出力</strong>';
       hintBox.appendChild(hintTitle);
-      if(item.answer){
-        hintBox.innerHTML += textToTableHtml(item.answer);
+      if(item.hint){
+        hintBox.innerHTML += textToTableHtml(item.hint);
       }
       q.appendChild(hintBox);
 
@@ -187,8 +187,10 @@ function renderDrill(list){
       ta.setAttribute('autocomplete', 'off');
       ta.setAttribute('autocorrect', 'off');
       ta.setAttribute('autocapitalize', 'off');
-      ta.dataset.answer = item.answer ?? '';
+      ta.dataset.hint = item.hint ?? '';
       if(item.another) ta.dataset.another = item.another;
+      if(item.explanation) ta.dataset.explanation = item.explanation;
+      if(item.filename) ta.dataset.filename = item.filename;
       editorContainer.appendChild(highlightLayer);
       editorContainer.appendChild(ta);
       editorWrap.appendChild(gutter);
@@ -196,12 +198,14 @@ function renderDrill(list){
 
       const btn = document.createElement('button'); btn.className='small-btn'; btn.textContent='実行して判定';
       const btnClear = document.createElement('button'); btnClear.className='small-btn'; btnClear.textContent='クリア';
-      const btnHint = document.createElement('button'); btnHint.className='small-btn hint-btn'; btnHint.textContent='💡 ヒント';
+      const btnHint = document.createElement('button'); btnHint.className='small-btn'; btnHint.textContent='💡 ヒント';
+      const btnShowAnswer = document.createElement('button'); btnShowAnswer.className='small-btn'; btnShowAnswer.textContent=' 解答例を確認する';
       const ctrlWrap = document.createElement('div'); ctrlWrap.className='input-row';
       const ctrlInner = document.createElement('div'); ctrlInner.className='editor-controls';
       ctrlInner.appendChild(btn);
       ctrlInner.appendChild(btnClear);
       ctrlInner.appendChild(btnHint);
+      ctrlInner.appendChild(btnShowAnswer);
       ctrlWrap.appendChild(ctrlInner);
 
       const result = document.createElement('div'); result.className='result'; result.style.display='none';
@@ -296,49 +300,69 @@ function renderDrill(list){
         }
       });
 
+      btnShowAnswer.addEventListener('click', async ()=>{
+        const filename = ta.dataset.filename;
+        if(!filename){
+          alert('解答例ファイルが指定されていません。');
+          return;
+        }
+        const lectureIdPadded = String(lectureId).padStart(2, '0');
+        const filepath = `${lectureIdPadded}/drill/${filename}`;
+        try{
+          const resp = await fetch(filepath);
+          if(resp.ok){
+            const sqlCode = await resp.text();
+            ta.value = sqlCode.trim();
+            updateGutter();
+            updateHighlight();
+            autoResize();
+            ta.focus();
+          }else{
+            alert(`解答例ファイル ${filepath} が見つかりません。`);
+          }
+        }catch(e){
+          console.error('解答例読み込みエラー:', e);
+          alert(`解答例の読み込みに失敗しました: ${e.message}`);
+        }
+      });
+
       btn.addEventListener('click', async ()=>{
         const userSql = ta.value.trim();
-        const correct = (item.answer ?? '').toString();
-        const another = (item.another ?? '').toString();
-  if(!SQLLib || !db){
-          // sql.js がない
-          // 空欄なら正解表示、そうでなければ実行不可エラー
-          if(userSql === ''){
-            showAnswerOnly(result, answerBox, correct, item.explanation);
-          }else{
-            result.style.display='block'; result.className='result wrong'; result.textContent = 'SQL 実行環境が初期化されていません。';
-            answerBox.style.display='block'; answerBox.textContent = `期待される出力:
-${correct}`;
-            if(item.explanation) answerBox.innerHTML += '\n\n解説:\n' + item.explanation;
-          }
+        const hint = (ta.dataset.hint ?? '').toString();
+        const another = (ta.dataset.another ?? '').toString();
+        const explanation = (ta.dataset.explanation ?? '').toString();
+        
+        if(!SQLLib || !db){
+          result.style.display='block'; 
+          result.className='result wrong'; 
+          result.textContent = 'SQL 実行環境が初期化されていません。';
+          answerBox.style.display='none';
           return;
         }
 
-          if(userSql === ''){
-            showAnswerOnly(result, answerBox, correct, item.explanation);
-            return;
-          }
+        if(userSql === ''){
+          result.style.display='block'; 
+          result.className='result wrong'; 
+          result.textContent = 'SQLを入力してください。';
+          answerBox.style.display='none';
+          return;
+        }
 
         // 実行して出力を整形
         try{
-          // db.exec を使う（SELECT の場合）
           const res = db.exec(userSql);
           let out = '';
           let tableHtml = '';
           if(res.length === 0){
-            // 何も返さない（UPDATE/INSERT/etc.） -> 表示は空
             out = '';
           }else{
-            // 複数クエリの最初の結果セットを使う
             const r = res[0];
-            // テキスト出力（ヘッダ行はタブ区切り）
             out += r.columns.join('\t') + '\n';
             r.values.forEach(row => {
               out += row.map(v => v === null ? 'NULL' : v.toString()).join('\t') + '\n';
             });
             out = out.replace(/\n$/,'');
 
-            // HTML テーブルでの見た目
             tableHtml += '<table class="output-table"><thead><tr>' + r.columns.map(c=>`<th>${escapeHtml(c)}</th>`).join('') + '</tr></thead><tbody>';
             r.values.forEach(row => {
               tableHtml += '<tr>' + row.map(v=>`<td>${escapeHtml(v===null? 'NULL' : v.toString())}</td>`).join('') + '</tr>';
@@ -346,16 +370,47 @@ ${correct}`;
             tableHtml += '</tbody></table>';
           }
 
-          const ok = normalizeForCompare(out) === normalizeForCompare(correct) || (another && normalizeForCompare(out) === normalizeForCompare(another));
+          const ok = normalizeForCompare(out) === normalizeForCompare(hint) || (another && normalizeForCompare(out) === normalizeForCompare(another));
           if(ok){
-            showResult(result, answerBox, true, correct, item.explanation, out, tableHtml);
+            // 正解 - 解答例のSQLを読み込んで表示
+            result.style.display='block';
+            result.className='result correct';
+            result.innerHTML = '<strong>✅ 正解!</strong><br>あなたの出力結果:';
+            result.innerHTML += tableHtml;
+            
+            // 解答例のSQLファイルを読み込み
+            const filename = ta.dataset.filename;
+            const lectureIdPadded = String(lectureId).padStart(2, '0');
+            const sqlFilePath = `${lectureIdPadded}/drill/${filename}`;
+            
+            fetch(sqlFilePath)
+              .then(resp => {
+                if(!resp.ok) throw new Error('ファイルが見つかりません');
+                return resp.text();
+              })
+              .then(sqlText => {
+                answerBox.style.display='block';
+                answerBox.innerHTML = '<strong>📝 解答例:</strong><br><pre style="background:#f4f4f4; padding:8px; border-radius:4px; overflow-x:auto;"><code>' + escapeHtml(sqlText) + '</code></pre>';
+                if(another) answerBox.innerHTML += '<br><strong>別解:</strong><br>' + escapeHtml(another);
+                if(explanation) answerBox.innerHTML += '<br><strong>解説:</strong><br>' + escapeHtml(explanation);
+              })
+              .catch(err => {
+                answerBox.style.display='block';
+                answerBox.innerHTML = '<strong>⚠️ 解答例の読み込みに失敗しました</strong><br>' + escapeHtml(err.message);
+              });
           }else{
-            showResult(result, answerBox, false, correct, item.explanation, out, tableHtml);
+            // 不正解
+            result.style.display='block';
+            result.className='result wrong';
+            result.innerHTML = '<strong>❌ 不正解</strong><br>あなたの出力結果:';
+            result.innerHTML += tableHtml;
+            answerBox.style.display='none';
           }
         }catch(e){
-          result.style.display='block'; result.className='result wrong'; result.textContent = 'SQL 実行エラー: ' + e.message;
-          answerBox.style.display='block'; answerBox.textContent = `期待される出力:\n${correct}`;
-          if(item.explanation) answerBox.innerHTML += '\n\n解説:\n' + item.explanation;
+          result.style.display='block';
+          result.className='result wrong';
+          result.textContent = 'エラー: ' + e.message;
+          answerBox.style.display='none';
         }
       });
 
@@ -437,8 +492,26 @@ function resetAll(){
 
 function normalizeForCompare(s){
   if(s === null || s === undefined) return '';
-  // 改行は LF に統一、行末空白トリム、連続空白を単一スペースに
-  return s.toString().replace(/\r\n?/g,'\n').split('\n').map(line=>line.trim().replace(/\s+/g,' ')).join('\n').trim();
+  // 改行は LF に統一、行末空白トリム
+  // タブは保持し、連続するスペースのみを単一スペースに変換
+  return s.toString()
+    .replace(/\r\n?/g,'\n')
+    .split('\n')
+    .map(line => {
+      // 各行をタブで分割して、数値を正規化
+      return line.split('\t').map(cell => {
+        const trimmed = cell.trim();
+        // 数値かどうかをチェック（整数または小数）
+        if(/^-?\d+(\.\d+)?$/.test(trimmed)){
+          const num = parseFloat(trimmed);
+          // 整数の場合はそのまま、小数の場合は末尾のゼロを削除
+          return num.toString();
+        }
+        return trimmed;
+      }).join('\t');
+    })
+    .join('\n')
+    .trim();
 }
 
 function escapeHtml(str){

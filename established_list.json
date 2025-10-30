@@ -1,20 +1,20 @@
 [
   {
     "id": 1,
-    "question": "RDB の主キーを示すのはどれ？",
-    "choices": ["primary key", "foreign key", "unique"],
+    "question": "",
+    "choices": ["", "", ""],
     "code": "",
-    "answer": "primary key",
-    "another": "PRIMARY KEY",
-    "explanation": "主キーはテーブル内の各行を一意に識別する列または列の組み合わせです。"
+    "answer": "",
+    "another": "",
+    "explanation": ""
   },
   {
     "id": 1,
-    "question": "NULL と 0 の違いは？",
+    "question": "DBMS とは何の略語か英語で答えよ。",
     "choices": [],
     "code": "",
-    "answer": "NULL は値が存在しないこと、0 は数値のゼロ",
+    "answer": "Database Management System",
     "another": "",
-    "explanation": "NULL は未定義・不明を表し、0 は明示的な数値です。"
+    "explanation": "DBMS はデータベースを管理するシステムのことです。"
   }
 ]

@@ -3,7 +3,7 @@
     "id": 3,
     "filename": "ex-01_1.sql",
     "question": "`s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`created_on` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
-    "answer": "id\tname\tlevel\tcreated_on\n1\tMarvin\t35\t2020-09-23\n2\tZach\t62\t2020-10-25\n3\tCharlie\t57\t2020-12-05\n4\tTom\t1\t2020-12-05\n5\tIvan\t39\t2021-02-15\n6\tAlice\t42\t2021-06-14\n7\tTrudy\t48\t2021-11-28\n8\tBob\t33\t2022-03-22\n9\tWalter\t73\t2022-04-06\n10\tOscar\t44\t2022-11-10\n11\tEllen\t51\t2022-08-30\n12\tDave\t68\t2023-01-19\n13\tMallet\t64\t2023-02-02\n14\tEve\t46\t2023-09-07\n15\tTrent\t50\t2023-10-04\n16\tSteve\t70\t2024-01-27\n17\tWendy\t56\t2024-03-18\n18\tCarol\t28\t2024-05-11\n19\tJack\t61\t2024-07-12",
+    "hint": "id\tname\tlevel\tcreated_on\n1\tMarvin\t35\t2020-09-23\n2\tZach\t62\t2020-10-25\n3\tCharlie\t57\t2020-12-05\n4\tTom\t1\t2020-12-05\n5\tIvan\t39\t2021-02-15\n6\tAlice\t42\t2021-06-14\n7\tTrudy\t48\t2021-11-28\n8\tBob\t33\t2022-03-22\n9\tWalter\t73\t2022-04-06\n10\tOscar\t44\t2022-11-10\n11\tEllen\t51\t2022-08-30\n12\tDave\t68\t2023-01-19\n13\tMallet\t64\t2023-02-02\n14\tEve\t46\t2023-09-07\n15\tTrent\t50\t2023-10-04\n16\tSteve\t70\t2024-01-27\n17\tWendy\t56\t2024-03-18\n18\tCarol\t28\t2024-05-11\n19\tJack\t61\t2024-07-12",
     "another": "",
     "explanation": ""
   },
@@ -11,7 +11,7 @@
     "id": 3,
     "filename": "ex-01_2.sql",
     "question": "`s_characters` テーブルのすべてのレコードについて `id`、`last_login_at`、`created_on`、`id` を取得する SQL 文を記述し、実行せよ。なお、問題文に示した順番でカラムが並ぶようにすること。",
-    "answer": "id\tlast_login_at\tcreated_on\tid\n1\t2025-07-24 13:31:00\t2020-09-23\t1\n2\t2025-07-30 18:33:00\t2020-10-25\t2\n3\t2025-07-29 20:37:00\t2020-12-05\t3\n4\tNULL\t2020-12-05\t4\n5\t2025-07-18 19:29:00\t2021-02-15\t5\n6\t2025-09-18 14:22:00\t2021-06-14\t6\n7\t2025-09-29 12:37:00\t2021-11-28\t7\n8\t2025-08-03 09:11:00\t2022-03-22\t8\n9\t2025-09-14 22:10:00\t2022-04-06\t9\n10\t2025-09-10 21:00:00\t2022-11-10\t10\n11\t2025-09-25 23:55:00\t2022-08-30\t11\n12\t2025-08-15 16:08:00\t2023-01-19\t12\n13\t2025-08-27 18:50:00\t2023-02-02\t13\n14\t2025-10-07 10:17:00\t2023-09-07\t14\n15\t2025-10-11 17:20:00\t2023-10-04\t15\n16\t2025-10-06 09:14:00\t2024-01-27\t16\n17\t2025-08-08 10:56:00\t2024-03-18\t17\n18\t2025-10-03 11:42:00\t2024-05-11\t18\n19\t2025-09-02 15:43:00\t2024-07-12\t19",
+    "hint": "id\tlast_login_at\tcreated_on\tid\n1\t2025-07-24 13:31:00\t2020-09-23\t1\n2\t2025-07-30 18:33:00\t2020-10-25\t2\n3\t2025-07-29 20:37:00\t2020-12-05\t3\n4\tNULL\t2020-12-05\t4\n5\t2025-07-18 19:29:00\t2021-02-15\t5\n6\t2025-09-18 14:22:00\t2021-06-14\t6\n7\t2025-09-29 12:37:00\t2021-11-28\t7\n8\t2025-08-03 09:11:00\t2022-03-22\t8\n9\t2025-09-14 22:10:00\t2022-04-06\t9\n10\t2025-09-10 21:00:00\t2022-11-10\t10\n11\t2025-09-25 23:55:00\t2022-08-30\t11\n12\t2025-08-15 16:08:00\t2023-01-19\t12\n13\t2025-08-27 18:50:00\t2023-02-02\t13\n14\t2025-10-07 10:17:00\t2023-09-07\t14\n15\t2025-10-11 17:20:00\t2023-10-04\t15\n16\t2025-10-06 09:14:00\t2024-01-27\t16\n17\t2025-08-08 10:56:00\t2024-03-18\t17\n18\t2025-10-03 11:42:00\t2024-05-11\t18\n19\t2025-09-02 15:43:00\t2024-07-12\t19",
     "another": "",
     "explanation": ""
   },
@@ -19,15 +19,15 @@
     "id": 3,
     "filename": "ex-02_1.sql",
     "question": "`s_characters` テーブルのすべてのレコードについて `id`、`name`、`level`、`job` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「ID」「名前」「レベル」「ジョブ」となるようにせよ。",
-    "answer": "ID\t名前\tレベル\tジョブ\n1\tMarvin\t35\tPriest\n2\tZach\t62\tNinja\n3\tCharlie\t57\tWizard\n4\tTom\t1\tFighter\n5\tIvan\t39\tMonk\n6\tAlice\t42\tPriest\n7\tTrudy\t48\tFighter\n8\tBob\t33\tMonk\n9\tWalter\t73\tSamurai\n10\tOscar\t44\tFighter\n11\tEllen\t51\tWizard\n12\tDave\t68\tSamurai\n13\tMallet\t64\tWizard\n14\tEve\t46\tNinja\n15\tTrent\t50\tPriest\n16\tSteve\t70\tSamurai\n17\tWendy\t56\tFighter\n18\tCarol\t28\tPriest\n19\tJack\t61\tWizard",
+    "hint": "ID\t名前\tレベル\tジョブ\n1\tMarvin\t35\tPriest\n2\tZach\t62\tNinja\n3\tCharlie\t57\tWizard\n4\tTom\t1\tFighter\n5\tIvan\t39\tMonk\n6\tAlice\t42\tPriest\n7\tTrudy\t48\tFighter\n8\tBob\t33\tMonk\n9\tWalter\t73\tSamurai\n10\tOscar\t44\tFighter\n11\tEllen\t51\tWizard\n12\tDave\t68\tSamurai\n13\tMallet\t64\tWizard\n14\tEve\t46\tNinja\n15\tTrent\t50\tPriest\n16\tSteve\t70\tSamurai\n17\tWendy\t56\tFighter\n18\tCarol\t28\tPriest\n19\tJack\t61\tWizard",
     "another": "",
     "explanation": ""
   },
   {
     "id": 3,
     "filename": "ex-02_2.sql",
-    "question": "`s_users` テーブルのすべてのレコードについて `id`、`name`、`age` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「ID」「名前」「年齢」となるようにせよ。",
-    "answer": "ID\t名前\t年齢\n1\tAlice\t20\n2\tBob\t25",
+    "question": "`s_users` テーブルのすべてのレコードについて `id`、`name`、`age` を取得する SQL 文を記述し、実行せよ。なお、カラムは問題文に示した順序で並ぶようにし、それぞれのカラムのヘッダ（ラベル）が「出席番号」「氏名」「年齢」となるようにせよ。",
+    "hint": "出席番号\t氏名\t年齢\n1\tAlice\t20\n2\tBob\t25",
     "another": "",
     "explanation": ""
   },
@@ -35,7 +35,7 @@
     "id": 3,
     "filename": "ex-03_1.sql",
     "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`level`、`buff`、「要調査 / 問題なし」という固定文字列を表示する SQL を記述せよ。最後の列のヘッダ（ラベル）は「不正行為の疑い?」とすること。",
-    "answer": "id\tname\tlevel\tbuff\t不正行為の疑い?\n1\tMarvin\t35\t-0.15\t要調査 / 問題なし\n2\tZach\t62\t0.10\t要調査 / 問題なし\n3\tCharlie\t57\t0.00\t要調査 / 問題なし\n4\tTom\t1\t0.00\t要調査 / 問題なし\n5\tIvan\t39\t-0.07\t要調査 / 問題なし\n6\tAlice\t42\t0.00\t要調査 / 問題なし\n7\tTrudy\t48\t0.00\t要調査 / 問題なし\n8\tBob\t33\t0.05\t要調査 / 問題なし\n9\tWalter\t73\t0.00\t要調査 / 問題なし\n10\tOscar\t44\t0.05\t要調査 / 問題なし\n11\tEllen\t51\t0.10\t要調査 / 問題なし\n12\tDave\t68\t0.00\t要調査 / 問題なし\n13\tMallet\t64\t0.10\t要調査 / 問題なし\n14\tEve\t46\t0.10\t要調査 / 問題なし\n15\tTrent\t50\t0.00\t要調査 / 問題なし\n16\tSteve\t70\t0.05\t要調査 / 問題なし\n17\tWendy\t56\t0.10\t要調査 / 問題なし\n18\tCarol\t28\t-0.20\t要調査 / 問題なし\n19\tJack\t61\t0.05\t要調査 / 問題なし",
+    "hint": "id\tname\tlevel\tbuff\t不正行為の疑い?\n1\tMarvin\t35\t-0.15\t要調査 / 問題なし\n2\tZach\t62\t0.10\t要調査 / 問題なし\n3\tCharlie\t57\t0.00\t要調査 / 問題なし\n4\tTom\t1\t0.00\t要調査 / 問題なし\n5\tIvan\t39\t-0.07\t要調査 / 問題なし\n6\tAlice\t42\t0.00\t要調査 / 問題なし\n7\tTrudy\t48\t0.00\t要調査 / 問題なし\n8\tBob\t33\t0.05\t要調査 / 問題なし\n9\tWalter\t73\t0.00\t要調査 / 問題なし\n10\tOscar\t44\t0.05\t要調査 / 問題なし\n11\tEllen\t51\t0.10\t要調査 / 問題なし\n12\tDave\t68\t0.00\t要調査 / 問題なし\n13\tMallet\t64\t0.10\t要調査 / 問題なし\n14\tEve\t46\t0.10\t要調査 / 問題なし\n15\tTrent\t50\t0.00\t要調査 / 問題なし\n16\tSteve\t70\t0.05\t要調査 / 問題なし\n17\tWendy\t56\t0.10\t要調査 / 問題なし\n18\tCarol\t28\t-0.20\t要調査 / 問題なし\n19\tJack\t61\t0.05\t要調査 / 問題なし",
     "another": "",
     "explanation": ""
   },
@@ -43,7 +43,7 @@
     "id": 3,
     "filename": "ex-03_2.sql",
     "question": "`s_users` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。`age` カラムの出力 (XX歳) には、次のセクションで解説する「文字列の結合」を使用する必要があります。",
-    "answer": "grade\tcourse\tname\tage\n4\tM\tAlice\t20歳\n4\tM\tBob\t25歳",
+    "hint": "grade\tcourse\tname\tage\n4\tM\tAlice\t20歳\n4\tM\tBob\t25歳",
     "another": "",
     "explanation": ""
   },
@@ -51,7 +51,7 @@
     "id": 3,
     "filename": "ex-04_1.sql",
     "question": "`s_characters` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。",
-    "answer": "id\tsummary\n1\tMarvin (Priest Lv.35)\n2\tZach (Ninja Lv.62)\n3\tCharlie (Wizard Lv.57)\n4\tTom (Fighter Lv.1)\n5\tIvan (Monk Lv.39)\n6\tAlice (Priest Lv.42)\n7\tTrudy (Fighter Lv.48)\n8\tBob (Monk Lv.33)\n9\tWalter (Samurai Lv.73)\n10\tOscar (Fighter Lv.44)\n11\tEllen (Wizard Lv.51)\n12\tDave (Samurai Lv.68)\n13\tMallet (Wizard Lv.64)\n14\tEve (Ninja Lv.46)\n15\tTrent (Priest Lv.50)\n16\tSteve (Samurai Lv.70)\n17\tWendy (Fighter Lv.56)\n18\tCarol (Priest Lv.28)\n19\tJack (Wizard Lv.61)",
+    "hint": "id\tsummary\n1\tMarvin (Priest Lv.35)\n2\tZach (Ninja Lv.62)\n3\tCharlie (Wizard Lv.57)\n4\tTom (Fighter Lv.1)\n5\tIvan (Monk Lv.39)\n6\tAlice (Priest Lv.42)\n7\tTrudy (Fighter Lv.48)\n8\tBob (Monk Lv.33)\n9\tWalter (Samurai Lv.73)\n10\tOscar (Fighter Lv.44)\n11\tEllen (Wizard Lv.51)\n12\tDave (Samurai Lv.68)\n13\tMallet (Wizard Lv.64)\n14\tEve (Ninja Lv.46)\n15\tTrent (Priest Lv.50)\n16\tSteve (Samurai Lv.70)\n17\tWendy (Fighter Lv.56)\n18\tCarol (Priest Lv.28)\n19\tJack (Wizard Lv.61)",
     "another": "",
     "explanation": ""
   },
@@ -59,7 +59,7 @@
     "id": 3,
     "filename": "ex-04_2.sql",
     "question": "`s_characters` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。ただし、 `Boosted Level` は `level` を「1.2倍」にして切り上げた値とすること。",
-    "answer": "id\tLevel\tBoosted Level\n1\t35\t42\n2\t62\t75\n3\t57\t69\n4\t1\t2\n5\t39\t47\n6\t42\t51\n7\t48\t58\n8\t33\t40\n9\t73\t88\n10\t44\t53\n11\t51\t62\n12\t68\t82\n13\t64\t77\n14\t46\t56\n15\t50\t60\n16\t70\t84\n17\t56\t68\n18\t28\t34\n19\t61\t74",
+    "hint": "id\tLevel\tBoosted Level\n1\t35\t42\n2\t62\t75\n3\t57\t69\n4\t1\t2\n5\t39\t47\n6\t42\t51\n7\t48\t58\n8\t33\t40\n9\t73\t88\n10\t44\t53\n11\t51\t62\n12\t68\t82\n13\t64\t77\n14\t46\t56\n15\t50\t60\n16\t70\t84\n17\t56\t68\n18\t28\t34\n19\t61\t74",
     "another": "",
     "explanation": ""
   },
@@ -67,7 +67,71 @@
     "id": 3,
     "filename": "ex-05_1.sql",
     "question": "`s_characters` テーブルのすべてのレコードについて、次に示すようなカラムを出力する SQL を記述せよ。なお、`battle_position` は `job` が`「Fighter」「Samurai」「Monk」「Ninja」`のときに`「frontline」`、それ以外のときに`「backline」`となるようにすること。",
-    "answer": "id\tname\tjob\tbattle_position\n1\tMarvin\tPriest\tbackline\n2\tZach\tNinja\tfrontline\n3\tCharlie\tWizard\tbackline\n4\tTom\tFighter\tfrontline\n5\tIvan\tMonk\tfrontline\n6\tAlice\tPriest\tbackline\n7\tTrudy\tFighter\tfrontline\n8\tBob\tMonk\tfrontline\n9\tWalter\tSamurai\tfrontline\n10\tOscar\tFighter\tfrontline\n11\tEllen\tWizard\tbackline\n12\tDave\tSamurai\tfrontline\n13\tMallet\tWizard\tbackline\n14\tEve\tNinja\tfrontline\n15\tTrent\tPriest\tbackline\n16\tSteve\tSamurai\tfrontline\n17\tWendy\tFighter\tfrontline\n18\tCarol\tPriest\tbackline\n19\tJack\tWizard\tbackline",
+    "hint": "id\tname\tjob\tbattle_position\n1\tMarvin\tPriest\tbackline\n2\tZach\tNinja\tfrontline\n3\tCharlie\tWizard\tbackline\n4\tTom\tFighter\tfrontline\n5\tIvan\tMonk\tfrontline\n6\tAlice\tPriest\tbackline\n7\tTrudy\tFighter\tfrontline\n8\tBob\tMonk\tfrontline\n9\tWalter\tSamurai\tfrontline\n10\tOscar\tFighter\tfrontline\n11\tEllen\tWizard\tbackline\n12\tDave\tSamurai\tfrontline\n13\tMallet\tWizard\tbackline\n14\tEve\tNinja\tfrontline\n15\tTrent\tPriest\tbackline\n16\tSteve\tSamurai\tfrontline\n17\tWendy\tFighter\tfrontline\n18\tCarol\tPriest\tbackline\n19\tJack\tWizard\tbackline",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-05_2.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`buff`、`status` の各カラムを出力する SQL を記述せよ。なお、`status` は `buff` の値に応じて以下のように表示すること。なお`status`は`buff` が 0.0 のときは「–」、`buff` が負数の場合は「debuff」、`buff` が正数の場合は「buff」となるようにすること。",
+    "hint": "id\tname\tbuff\tstatus\n1\tMarvin\t-0.15\tdebuff\n2\tZach\t0.10\tbuff\n3\tCharlie\t0.00\t--\n4\tTom\t0.00\t--\n5\tIvan\t-0.07\tdebuff\n6\tAlice\t0.00\t--\n7\tTrudy\t0.00\t--\n8\tBob\t0.05\tbuff\n9\tWalter\t0.00\t--\n10\tOscar\t0.05\tbuff\n11\tEllen\t0.10\tbuff\n12\tDave\t0.00\t--\n13\tMallet\t0.10\tbuff\n14\tEve\t0.10\tbuff\n15\tTrent\t0.00\t--\n16\tSteve\t0.05\tbuff\n17\tWendy\t0.10\tbuff\n18\tCarol\t-0.20\tdebuff\n19\tJack\t0.05\tbuff",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-05_3.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`level`、`created_on`、`class` の各カラムを出力する SQL を記述せよ。なお、`class` は以下の条件により決定すること。`level` が「50」以上、かつ、`created_on` が「2022/12/31」以前の場合は「Master」とする。Master の条件を満たさず、`level` が「30」以上、かつ、`created_on` が「2023/12/31」以前の場合は「Veteran」とする。Master の条件も、Veteran の条件も満たさない場合は「Rookie」とする。",
+    "hint": "id\tname\tlevel\tcreated_on\tclass\n1\tMarvin\t35\t2020-09-23\tVeteran\n2\tZach\t62\t2020-10-25\tMaster\n3\tCharlie\t57\t2020-12-05\tMaster\n4\tTom\t1\t2020-12-05\tRookie\n5\tIvan\t39\t2021-02-15\tVeteran\n6\tAlice\t42\t2021-06-14\tVeteran\n7\tTrudy\t48\t2021-11-28\tVeteran\n8\tBob\t33\t2022-03-22\tVeteran\n9\tWalter\t73\t2022-04-06\tMaster\n10\tOscar\t44\t2022-11-10\tVeteran\n11\tEllen\t51\t2022-08-30\tMaster\n12\tDave\t68\t2023-01-19\tVeteran\n13\tMallet\t64\t2023-02-02\tVeteran\n14\tEve\t46\t2023-09-07\tVeteran\n15\tTrent\t50\t2023-10-04\tVeteran\n16\tSteve\t70\t2024-01-27\tRookie\n17\tWendy\t56\t2024-03-18\tRookie\n18\tCarol\t28\t2024-05-11\tRookie\n19\tJack\t61\t2024-07-12\tRookie",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-06_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`guild`、`guild or (name)` という名前のカラムを出力する SQL を記述せよ。なお、`guild or (name)` カラムの値は、次の条件に従って決定すること。`guild` が NULL でない場合は、その値（`guild`）を表示する。`guild` が NULL の場合は、`name` を括弧で囲んで表示する（例: (Charlie)）。CASE 式は使用せず、COALESCE 関数を用いること。",
+    "hint": "id\tname\tguild\tguild or (name)\n1\tMarvin\tYamato\tYamato\n2\tZach\tD.D.D\tD.D.D\n3\tCharlie\t\t(Charlie)\n4\tTom\t\t(Tom)\n5\tIvan\t\t(Ivan)\n6\tAlice\tYamato\tYamato\n7\tTrudy\tYamato\tYamato\n8\tBob\thameln\thameln\n9\tWalter\t\t(Walter)\n10\tOscar\thameln\thameln\n11\tEllen\tD.D.D\tD.D.D\n12\tDave\tYamato\tYamato\n13\tMallet\tD.D.D\tD.D.D\n14\tEve\tD.D.D\tD.D.D\n15\tTrent\tYamato\tYamato\n16\tSteve\thameln\thameln\n17\tWendy\tD.D.D\tD.D.D\n18\tCarol\t\t(Carol)\n19\tJack\thameln\thameln",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-07_1.sql",
+    "question": "`s_characters` テーブルから、キャラクタが所属しているギルドの一覧を重複なく取得する SQL を記述せよ。なお、NULL は「未所属」として出力すること。",
+    "hint": "ギルド\nhameln\nD.D.D\nYamato\n未所属",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-07_2.sql",
+    "question": "`s_characters` テーブルから、各ギルドに所属しているジョブの組み合わせを重複を除いて取得する SQL を記述せよ。出力するカラムは `ギルド` と `ジョブ` の2つとし、ギルドが NULL のときは「未所属」として出力すること。",
+    "hint": "ギルド\tジョブ\n未所属\tWizard\nD.D.D\tWizard\nD.D.D\tNinja\nhameln\tFighter\nhameln\tMonk\nYamato\tPriest\nhameln\tWizard\n未所属\tPriest\nD.D.D\tFighter\n未所属\tFighter\nYamato\tSamurai\nYamato\tFighter\nhameln\tSamurai\n未所属\tMonk\n未所属\tSamurai",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-08_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`created_on_1`（`created_on` をそのまま表示）、`created_on_2`（和暦形式で表示）の各カラムを出力する SQL を記述せよ。和暦形式は「令和X年XX月XX日」の形式とすること。なお、`created_on` は 2020-09-01 以降の日付であることを仮定してよい。\nヒント: 和暦（令和）の年は、西暦の値から 2018 を引くことで求めることができる。",
+    "hint": "id\tname\tcreated_on_1\tcreated_on_2\n1\tMarvin\t2020-09-23\t令和2年09月23日\n2\tZach\t2020-10-25\t令和2年10月25日\n3\tCharlie\t2020-12-05\t令和2年12月05日\n4\tTom\t2020-12-05\t令和2年12月05日\n5\tIvan\t2021-02-15\t令和3年02月15日\n6\tAlice\t2021-06-14\t令和3年06月14日\n7\tTrudy\t2021-11-28\t令和3年11月28日\n8\tBob\t2022-03-22\t令和4年03月22日\n9\tWalter\t2022-04-06\t令和4年04月06日\n10\tOscar\t2022-11-10\t令和4年11月10日\n11\tEllen\t2022-08-30\t令和4年08月30日\n12\tDave\t2023-01-19\t令和5年01月19日\n13\tMallet\t2023-02-02\t令和5年02月02日\n14\tEve\t2023-09-07\t令和5年09月07日\n15\tTrent\t2023-10-04\t令和5年10月04日\n16\tSteve\t2024-01-27\t令和6年01月27日\n17\tWendy\t2024-03-18\t令和6年03月18日\n18\tCarol\t2024-05-11\t令和6年05月11日\n19\tJack\t2024-07-12\t令和6年07月12日",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-09_1.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`last_login_at`、`最終ログイン` という名前のカラムを出力する SQL を記述せよ。`最終ログイン` カラムには、「2025年10月15日」を基準として、最終ログインからの経過日数を「XX日前」の形式で表示すること。`last_login_at` が NULL の場合は空欄とすること。",
+    "hint": "id\tname\tlast_login_at\t最終ログイン\n1\tMarvin\t2025-07-24 13:31:00\t83日前\n2\tZach\t2025-07-30 18:33:00\t77日前\n3\tCharlie\t2025-07-29 20:37:00\t78日前\n4\tTom\t\t\n5\tIvan\t2025-07-18 19:29:00\t89日前\n6\tAlice\t2025-09-18 14:22:00\t27日前\n7\tTrudy\t2025-09-29 12:37:00\t16日前\n8\tBob\t2025-08-03 09:11:00\t73日前\n9\tWalter\t2025-09-14 22:10:00\t31日前\n10\tOscar\t2025-09-10 21:00:00\t35日前\n11\tEllen\t2025-09-25 23:55:00\t20日前\n12\tDave\t2025-08-15 16:08:00\t61日前\n13\tMallet\t2025-08-27 18:50:00\t49日前\n14\tEve\t2025-10-07 10:17:00\t8日前\n15\tTrent\t2025-10-11 17:20:00\t4日前\n16\tSteve\t2025-10-06 09:14:00\t9日前\n17\tWendy\t2025-08-08 10:56:00\t68日前\n18\tCarol\t2025-10-03 11:42:00\t12日前\n19\tJack\t2025-09-02 15:43:00\t43日前",
+    "another": "",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "filename": "ex-09_2.sql",
+    "question": "`s_characters` テーブルのすべてのレコードについて、`id`、`name`、`Last Login`（`last_login_at` の日付部分のみ）、`Days Since Last Login`（経過日数を「XX days ago」形式で表示）、`Is Active User?`（アクティブユーザーかどうか）の各カラムを出力する SQL を記述せよ。`Days Since Last Login` は「2025年10月15日」を基準として計算し、`Is Active User?` は最終ログインから「50日以内」であれば「Yes」、それ以外は「No」とすること。`last_login_at` が NULL の場合は、`Days Since Last Login` は空欄、`Is Active User?` は「No」とすること。",
+    "hint": "id\tname\tLast Login\tDays Since Last Login\tIs Active User?\n1\tMarvin\t2025-07-24\t83 days ago\tNo\n2\tZach\t2025-07-30\t77 days ago\tNo\n3\tCharlie\t2025-07-29\t78 days ago\tNo\n4\tTom\t\t\tNo\n5\tIvan\t2025-07-18\t89 days ago\tNo\n6\tAlice\t2025-09-18\t27 days ago\tYes\n7\tTrudy\t2025-09-29\t16 days ago\tYes\n8\tBob\t2025-08-03\t73 days ago\tNo\n9\tWalter\t2025-09-14\t31 days ago\tYes\n10\tOscar\t2025-09-10\t35 days ago\tYes\n11\tEllen\t2025-09-25\t20 days ago\tYes\n12\tDave\t2025-08-15\t61 days ago\tNo\n13\tMallet\t2025-08-27\t49 days ago\tYes\n14\tEve\t2025-10-07\t8 days ago\tYes\n15\tTrent\t2025-10-11\t4 days ago\tYes\n16\tSteve\t2025-10-06\t9 days ago\tYes\n17\tWendy\t2025-08-08\t68 days ago\tNo\n18\tCarol\t2025-10-03\t12 days ago\tYes\n19\tJack\t2025-09-02\t43 days ago\tYes",
     "another": "",
     "explanation": ""
   }
